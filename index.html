@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MAISON D'OR</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <div class="navbar">
+                <h3 class="logo">MAISON D'OR</h3>
+                  <input type="checkbox" id="menu-toggle">
+                <nav class="navlinks">
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="menu.html">Menu</a> </li>
+                        <li><a href="#about">About</a> </li>
+                        <li><a href="#combo">Combo</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="nav-right">
+                    <nav class="nav-button">
+                        <a href="#reserve.html" class="reserve">Book a Table</a>
+                    </nav>
+                     <label for="menu-toggle" class="hamburger">
+                        &#9776;
+                    </label>
+                </div>
+            </div>
+        </div>
+        <main>
+            <section id="home" class="hero-container">
+                <div class="hero-contents">
+                    <h3>Experience</h3>
+                    <h2>REAL INGREDIENTS.<br>UNFORGETTABLE FLAVOR.</h2>
+                    <P>An intimate dining experience celebarting seasonal <br> tastes and fine pairings.</P>
+                    </div>
+                    <div class="buttons">
+                        <a href="menu.html" class="menu">Menu</a>
+                        <a href="#reserve.html" class="book">Book a Table</a>
+                </div>
+            </section>
+        </main>
+    </header>
+    <section id="categories" class="product-container">
+        <div class="product-contents">
+            <div class="product-img">
+                <img src="images/starter.jpg" alt="Starter">
+                <div class="products-info">
+                    <p>Starters</p>
+                </div>
+            </div>
+            <div class="product-img">
+                <img src="images/spaghetti.jpg" alt="Spaghetti">
+                <div class="products-info">
+                    <p>Pasta</p>
+                </div>
+            </div>
+            <div class="product-img">
+                <img src="images/soup.jpg" alt="Soup">
+                <div class="products-info">
+                    <p>Soup</p>
+                </div>
+            </div>
+            <div class="product-img">
+                <img src="images/pizza.jpg" alt="Pizza">
+                <div class="products-info">
+                    <p>Pizza</p>
+                </div>
+            </div>
+            <div class="product-img">
+                <img src="images/beverage.jpg" alt="Beverage">
+                <div class="products-info">
+                    <p>Beverage</p>
+                </div>
+            </div>
+            <div class="product-img">
+                <img src="images/deserts.jpg" alt="Desserts">
+                <div class="products-info">
+                    <p>Desserts</p>
+                </div>
+            </div>
+            </div>
+            </section>
+            <section id="menu" class="menu-container">
+                <h2 class=" h2">Our Menu
+                <a href="menu.html" class="menu-html">View all ></a>
+                </h2>
+                <div class="menu-card">
+                    <div class="menu-img">
+                        <img src="menu.images/breakfast.jpg" alt="Breakfast">
+                        <div class="menu-info">
+                            <h4>Pancakes</h4>
+                            <p>$8.67</p>
+                        </div>
+                    </div>
+                    <div class="menu-img">
+                        <img src="menu.images/rice.jpg" alt="Rice">
+                        <div class="menu-info">
+                            <h4>Coconut Rice</h4>
+                            <p>$12.45</p>
+                        </div>
+                    </div>
+                    <div class="menu-img">
+                        <img src="menu.images/pasta.jpg" alt="Pasta">
+                        <div class="menu-info">
+                            <h4>Spaghetti</h4>
+                            <p>$9.78</p>
+                        </div>
+                    </div>
+                    <div class="menu-img">
+                        <img src="menu.images/egusi.jpg" alt="Egusi">
+                        <div class="menu-info">
+                            <h4>Egusi Soup</h4>
+                            <p>$9.45</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class="about-container">
+        <div class="about-content">
+        <div class="about-img">
+            <img src="menu.images/egusi.jpg" alt="Egusi">
+            <div class="about-info">
+                <h2>About</h2>
+                <p>Every meal is a chance to slow down, gather around<br> the table and experience food
+                made with genuine care. <br>We started with a simple belief <b>" The best dining <br>moments happen when
+                thoughtful recipes, fresh <br>ingredients and warm hospitality come together."</b><br> Our kitchen
+                focuses on balanced flavors rooted in<br> modern touches. </p>
+            </div>
+        </div>
+        <div class="about-button">
+        <button class="about-list">
+            <h4>Fresh Ingredients</h4>
+            <p>Safe & Preservative Free</p>
+        </button>
+        <button class="about-list">
+            <h4>100% Neatly Cooked</h4>
+            <p>Our kitchen is spotless</p>
+        </button>
+        <button class="about-list">
+            <h4>Customer Service</h4>
+            <p>Good services from staffs</p>
+        </button>
+    </div>
+        </div>
+        </section>
+    <section id="reserve.html" class="reserve">
+        <div class="reservation-content">
+            <h2>Reservation</h2>
+            <hr class="divider" />
+            <p>Reserve a table to enjoy premium service.</p>
+            <div class="reservation-form">
+            <form>
+                
+                <label for="date">Date</label>
+                <input type="date" id="date" placeholder="mm/dd/yy" name="date">
+                <label for="time">Time</label>
+                <input type="time" id="time" placeholder="00:00" name="time">
+                <label for="number">Guests</label>
+                <input type="number" id="guest" placeholder="- 2 +" name="guest">
+            </div>
+                <fieldset>
+                    <legend><h4>Personal Information</h4></legend>
+                    <label for="fullname">Full Name:</label>
+                    <input type="name" id="name" name="name" required>
+                    <label for="number">Phone:</label>
+                    <input type="number" id="number" name="number" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </fieldset>
+                <form action="/register" method="POST">
+                    <button class="submit">Reserve your table</button>
+                </form>
+                <p>No payment. We confirm only on email within an hour.</p>
+            </form>
+            </div>
+        </div>
+
+    </section>
+    <section id="combo" class="combo-container">
+    <div class="combo-content">
+    <h2>Combo Package</h2>
+    <div class="combo-card">
+    <div class="combo-img">
+        <img src="combo.images/Family.jpeg" alt="family combo">
+    <div class="combo-info">
+        <h3>Family of 6</h3>
+        <button class="combo-button">Book a table</button>
+        </div>
+    </div>
+    <div class="combo-img">
+        <img src="combo.images/Date.jpeg" alt="date combo">
+        <div class="combo-info">
+            <h3>Date Night</h3>
+            <button class="combo-button">Book a table</button>
+        </div>
+    </div>
+    <div class="combo-img">
+        <img src="combo.images/solo.jpeg" alt="solo combo">
+        <div class="combo-info">
+            <h3>Solo Date</h3>
+            <button class="combo-button">Book a table</button>
+        </div>
+        </div>
+    </div>
+    </div>
+    </section>
+    <footer id="footer" class="footer-container">
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3 class="footer-logo">MAISON D'OR</h3>
+                <p>Sweet Moments, Happier Days</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4>
+                <ul>
+                    <li><a href="mailto:hello@example.com">Email</a></li>
+                    <li><a href="tel:0900000000">Call us</a></li>
+                <li><p>Location: 123 Main Street, Portharcourt<br> Rivers State</p></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MAISON D'OR. All rights are reserved.</p>
+        </div>
+    </footer>
+    </body>
+</html>
